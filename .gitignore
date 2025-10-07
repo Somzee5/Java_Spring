@@ -1,0 +1,66 @@
+# =========================
+# Java + Maven + IntelliJ
+# =========================
+
+# Maven build output
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.iws
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Dependency cache
+.mvn/
+.settings/
+.classpath
+.project
+
+# Spring Boot specific
+# (in case you use embedded Tomcat or local configs)
+*.war
+*.jar
+*.ear
+
+# Local environment/config files
+application-local.yml
+application-local.properties
+.env
+
+# Backup or temp folders
+*/__MACOSX/
+*/.vscode/
+*.bak
+
+# JetBrains IDE indexes
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/httpRequests
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
+
+# Optional: if using Lombok or generated sources
+*.class
+generated-sources/
+
+# =========================
+# Keep only these
+# =========================
+# src/ directory (Java + resources)
+# pom.xml for dependencies
+# README.md or notes if you keep any
