@@ -9,6 +9,6 @@ public class Hello {
     @RequestMapping("/")
     public String greet()
     {
-        return "Helloooo";
+        return "Hellooooii";
     }
 }
